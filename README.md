@@ -11,6 +11,7 @@ Add your name and GitHub username to the list (or anything else if you do not wa
 * Ada Lovelace, adalovelace
 * Marie Curie, mariecurie
 * Jane Goodall, janegoodall
+* Byungsuk Min, mbsmbs
 
 ## Intro to Markdown
 
